@@ -113,4 +113,19 @@ plaatje: T8-tokkel.png
 geluid: Langzaam=T8 langzaam.mp3
 geluid: Op tempo=T8 tempo.mp3
 
+<t>T9 · 8 achtsten, (4/4)</t>
+De duim speelt de bas (grondtoon van het akkoord), gevolgd door 2 snaren tegelijk.
+Vingers: p, dan i-m samen, 
+Tel: e-ne, twee-je, drie-je, vie-re
+geluid: Langzaam=T9 langzaam.mp3
+geluid: Op tempo=T9 tempo.mp3
+
+Am
+e|-----------------|
+B|---1---1---1---1-|
+G|---2---2---2---2-|
+D|-----------------|
+A|-0---0---0---0---|
+E|-----------------|
+
 
