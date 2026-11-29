@@ -404,6 +404,17 @@ async function toonSong(bestand) {
   teken();
 }
 
+// ---- Tokkelsongs: toont songs/10-tokkelsongs.pdf ----
+const TOKKELSONGS_PDF = '10-tokkelsongs.pdf';
+async function toonTokkelsongs() {
+  terugNaar = '#tokkels';
+  document.title = 'Tokkelsongs – ' + INST.tabbladTitel;
+  const map = await songsMap();
+  const pad = map + '/' + encodeURIComponent(TOKKELSONGS_PDF);
+  app.innerHTML = `<div class="balk"><a class="noten" href="#tokkels">‹ Tokkels</a><span class="info">Tokkelsongs</span><a class="los" href="${pad}" target="_blank" rel="noopener">Los openen</a></div><div id="inhoud"></div>`;
+  await toonPdf(pad, document.getElementById('inhoud'));
+}
+
 // ---- Tokkelpagina: leest songs/tokkels.txt ----
 function parseTokkels(tekst) {
   const blokken = [];
@@ -451,7 +462,7 @@ async function toonTokkels(nr) {
   }
   const kiezer = blokken.filter(b => b.nr).map(b => `<a class="noten klein" href="#tokkels/${b.nr}">${b.nr}</a>`).join('');
   app.innerHTML = '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>Tokkels</h1>' + AKKOORDEN_LINK + '</div>' +
-    (kiezer ? '<div class="notenrij">' + kiezer + '</div>' : '') +
+    '<div class="notenrij">' + kiezer + '<a class="noten" href="#tokkelsongs">🎼 Tokkelsongs</a></div>' +
     blokken.map(b => `<section class="tokkel${b.nr && b.nr === nr ? ' gekozen' : ''}" id="tokkel-${esc(b.nr || '')}">
       <h2>${esc(b.titel)}</h2>` + b.regels.map(r =>
         r.t === 'tab' ? `<pre class="tab">${esc(r.tekst)}</pre>` :
@@ -484,6 +495,7 @@ function route() {
   if (huidigGeluid) { huidigGeluid.pause(); huidigGeluid = null; }
   if (location.hash === '#repertoire') toonOverzicht('rep');
   else if (location.hash === '#nieuw') toonOverzicht('nieuw');
+  else if (location.hash === '#tokkelsongs') toonTokkelsongs();
   else if (location.hash === '#tokkels' || location.hash.startsWith('#tokkels/')) toonTokkels(decodeURIComponent(location.hash.slice(9)).toUpperCase());
   else if (location.hash.startsWith('#taal/')) toonOverzicht('taal-' + decodeURIComponent(location.hash.slice(6)).toUpperCase());
   else if (location.hash.startsWith('#bekijk/')) {
