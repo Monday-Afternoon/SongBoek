@@ -113,5 +113,4 @@ plaatje: T8-tokkel.png
 geluid: Langzaam=T8 langzaam.mp3
 geluid: Op tempo=T8 tempo.mp3
 
-<t>Tokkelsongs</t>
-plaatje: 10 tokkelsongs.pdf
+
