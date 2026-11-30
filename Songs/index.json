@@ -640,6 +640,16 @@
   "goed": false
  },
  {
+  "bestand": "Down The Line.html",
+  "titel": "Down The Line",
+  "artiest": "Fred Eaglesmith",
+  "key": "A",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-11-30",
+  "goed": false
+ },
+ {
   "bestand": "Drivin' My Life Away.html",
   "titel": "Drivin' My Life Away",
   "artiest": "Eddie Rabbitt (1980)",
@@ -1157,6 +1167,16 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-01",
+  "goed": false
+ },
+ {
+  "bestand": "Jealous Guy.html",
+  "titel": "Jealous Guy",
+  "artiest": "Hurray for the Riff Raff met Alynda Segarra",
+  "key": "A",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-11-30",
   "goed": false
  },
  {
