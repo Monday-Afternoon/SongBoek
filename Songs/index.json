@@ -130,6 +130,16 @@
   "goed": false
  },
  {
+  "bestand": "Amelia.html",
+  "titel": "Amelia",
+  "artiest": "Greg Trooper",
+  "key": "Em",
+  "repertoire": false,
+  "taal": "IERS",
+  "toegevoegd": "2026-12-03",
+  "goed": false
+ },
+ {
   "bestand": "American Pie.html",
   "titel": "American Pie",
   "artiest": "Don McLean",
@@ -1092,7 +1102,7 @@
  {
   "bestand": "Inisheer - M.A.Versie.html",
   "titel": "Inisheer - M.A.Versie",
-  "artiest": "Greg Trooper (2003)",
+  "artiest": "Greg Trooper (2003) M.A.Versie",
   "key": "C",
   "repertoire": true,
   "taal": "IERS",
