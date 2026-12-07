@@ -1477,7 +1477,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
-  "goed": false
+  "goed": true
  },
  {
   "bestand": "Morning Of My Life.html",
@@ -2150,6 +2150,16 @@
   "goed": false
  },
  {
+  "bestand": "The Garden of Jane Delawney.html",
+  "titel": "The Garden of Jane Delawney",
+  "artiest": "Trees (1970)",
+  "key": "C",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-07",
+  "goed": false
+ },
+ {
   "bestand": "The Green Fields of France.html",
   "titel": "The Green Fields of France",
   "artiest": "The Fureys",
@@ -2587,7 +2597,7 @@
   "repertoire": true,
   "taal": "NL",
   "toegevoegd": "2026-11-30",
-  "goed": false
+  "goed": true
  },
  {
   "bestand": "Ze Kwamen Uit 't Zuiden.html",
