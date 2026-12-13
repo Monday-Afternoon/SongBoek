@@ -212,7 +212,7 @@ async function toonOverzicht(modus = 'alle') {
     : nieuw
     ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>De 10 nieuwste songs</h1>' + AKKOORDEN_LINK + '</div>'
     : huis
-    ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>Huiswerk</h1>' + AKKOORDEN_LINK + '</div><p class="info">' + esc(INST.huiswerkTekst || 'Om thuis eens te verkennen / te oefenen voor de volgende Monday Afternoon') + '</p>'
+    ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>"Huiswerk"</h1>' + AKKOORDEN_LINK + '</div><p class="info">' + esc(INST.huiswerkTekst || 'Om thuis eens te verkennen / te oefenen voor de volgende Monday Afternoon') + '</p>'
     : taal
     ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>' + esc(TALEN[taal] || taal) + '</h1>' + AKKOORDEN_LINK + '</div>'
     : '<div class="kop"><h1>' + esc(INST.titel) + '</h1><span class="notenrij" style="margin:0"><a class="noten" href="#nieuw">🆕 Laatste 10</a><a class="noten" href="#repertoire">★ In ons repertoire</a>' + Object.keys(TALEN).map(t => '<a class="noten klein" href="#taal/' + t + '" title="' + TALEN[t] + '">' + (TAALKNOP[t] || t) + '</a>').join('') + AKKOORDEN_LINK + TOKKEL_LINK + '<a class="noten klein" href="#huiswerk" title="Huiswerk">H</a></span></div>') + '<input type="search" id="zoek" placeholder="Zoek op titel of artiest" aria-label="Zoeken"' + (nieuw ? ' style="display:none"' : '') + '><div class="lijst' + (rep ? ' compact' : '') + '" id="lijst"></div>';
