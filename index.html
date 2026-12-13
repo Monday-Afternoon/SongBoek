@@ -181,7 +181,7 @@ const PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
 let terugNaar = '#';   // waar de terug-link van een song heen gaat (overzicht of repertoire)
 const TALEN = {NL: 'Nederlandstalige songs', FR: 'Franstalige songs', SP: 'Spaanstalige songs', IERS: 'Ierse songs', D: 'Duitse songs'};
 const TAALKNOP = {IERS: 'Iers'};   // tekst op het knopje (standaard de code zelf)
-const terugLink = () => `<a class="terug" href="${terugNaar}">‹ ${terugNaar === '#repertoire' ? 'Repertoire' : terugNaar === '#nieuw' ? 'Nieuwste songs' : terugNaar.startsWith('#taal/') ? TALEN[terugNaar.slice(6)] || 'Taal' : 'Alle songs'}</a>`;
+const terugLink = () => `<a class="terug" href="${terugNaar}">‹ ${terugNaar === '#repertoire' ? 'Repertoire' : terugNaar === '#nieuw' ? 'Nieuwste songs' : terugNaar === '#huiswerk' ? 'Huiswerk' : terugNaar.startsWith('#taal/') ? TALEN[terugNaar.slice(6)] || 'Taal' : 'Alle songs'}</a>`;
 
 // GitHub Pages let op hoofdletters: zoek de map 'songs' of 'Songs'
 let mapBelofte;
@@ -202,17 +202,20 @@ const TABREGEL = /^\s*[eEBGDAa][#b]?\s*\|[-0-9\s|hpbrxs\/\\~^()*.<>:]*$/;
 const isGoed = v => /^(ja|true|1|x)$/i.test(String(v == null ? '' : v).trim());
 
 async function toonOverzicht(modus = 'alle') {
-  const rep = modus === 'rep', nieuw = modus === 'nieuw';
+  const rep = modus === 'rep', nieuw = modus === 'nieuw', huis = modus === 'huiswerk';
   const taal = modus.startsWith('taal-') ? modus.slice(5) : '';
-  terugNaar = rep ? '#repertoire' : nieuw ? '#nieuw' : taal ? '#taal/' + taal : '#';
-  document.title = (rep ? 'Ons repertoire' : nieuw ? 'Nieuwste songs' : taal ? (TALEN[taal] || taal) : '') ? (rep ? 'Ons repertoire' : nieuw ? 'Nieuwste songs' : (TALEN[taal] || taal)) + ' – ' + INST.tabbladTitel : INST.tabbladTitel;
+  terugNaar = rep ? '#repertoire' : nieuw ? '#nieuw' : huis ? '#huiswerk' : taal ? '#taal/' + taal : '#';
+  const paginaNaam = rep ? 'Ons repertoire' : nieuw ? 'Nieuwste songs' : huis ? 'Huiswerk' : taal ? (TALEN[taal] || taal) : '';
+  document.title = paginaNaam ? paginaNaam + ' – ' + INST.tabbladTitel : INST.tabbladTitel;
   app.innerHTML = (rep
     ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>In ons repertoire</h1>' + AKKOORDEN_LINK + '</div>'
     : nieuw
     ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>De 10 nieuwste songs</h1>' + AKKOORDEN_LINK + '</div>'
+    : huis
+    ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>Huiswerk</h1>' + AKKOORDEN_LINK + '</div><p class="info">' + esc(INST.huiswerkTekst || 'Om thuis eens te verkennen / te oefenen voor de volgende Monday Afternoon') + '</p>'
     : taal
     ? '<a class="terug" href="#">‹ Alle songs</a><div class="kop"><h1>' + esc(TALEN[taal] || taal) + '</h1>' + AKKOORDEN_LINK + '</div>'
-    : '<div class="kop"><h1>' + esc(INST.titel) + '</h1><span class="notenrij" style="margin:0"><a class="noten" href="#nieuw">🆕 Laatste 10</a><a class="noten" href="#repertoire">★ In ons repertoire</a>' + Object.keys(TALEN).map(t => '<a class="noten klein" href="#taal/' + t + '" title="' + TALEN[t] + '">' + (TAALKNOP[t] || t) + '</a>').join('') + AKKOORDEN_LINK + TOKKEL_LINK + '</span></div>') + '<input type="search" id="zoek" placeholder="Zoek op titel of artiest" aria-label="Zoeken"' + (nieuw ? ' style="display:none"' : '') + '><div class="lijst' + (rep ? ' compact' : '') + '" id="lijst"></div>';
+    : '<div class="kop"><h1>' + esc(INST.titel) + '</h1><span class="notenrij" style="margin:0"><a class="noten" href="#nieuw">🆕 Laatste 10</a><a class="noten" href="#repertoire">★ In ons repertoire</a>' + Object.keys(TALEN).map(t => '<a class="noten klein" href="#taal/' + t + '" title="' + TALEN[t] + '">' + (TAALKNOP[t] || t) + '</a>').join('') + AKKOORDEN_LINK + TOKKEL_LINK + '<a class="noten klein" href="#huiswerk" title="Huiswerk">H</a></span></div>') + '<input type="search" id="zoek" placeholder="Zoek op titel of artiest" aria-label="Zoeken"' + (nieuw ? ' style="display:none"' : '') + '><div class="lijst' + (rep ? ' compact' : '') + '" id="lijst"></div>';
   let songs;
   try {
     const r = await fetch((await songsMap()) + '/index.json', {cache:'no-cache'});
@@ -223,6 +226,7 @@ async function toonOverzicht(modus = 'alle') {
     return;
   }
   if (rep) songs = songs.filter(s => s.repertoire);
+  if (huis) songs = songs.filter(s => isGoed(s.huiswerk));
   if (taal) songs = songs.filter(s => (s.taal || '').toUpperCase() === taal);
   if (nieuw) {
     // nieuwste eerst; bij dezelfde datum op titel
@@ -237,6 +241,8 @@ async function toonOverzicht(modus = 'alle') {
       `<a class="${isGoed(s.goed) ? 'goed' : ''}" href="#/${encodeURIComponent(s.bestand)}"><span class="t">${s.repertoire && !rep ? '<span class="ster" role="img" aria-label="In ons repertoire">★</span>' : ''}${isGoed(s.goed) ? '<span class="vink" role="img" aria-label="Gaat al goed">✓</span>' : ''}${esc(s.titel)}</span><span class="m">${esc(s.artiest)}${s.key ? ' · ' + esc(s.key) : ''}${nieuw && s.toegevoegd ? ' · toegevoegd ' + esc(datum(s.toegevoegd).replace(' · ', '')) : ''}</span></a>`).join('')
       || (taal && !songs.length
         ? '<p class="info">Nog geen songs met taal ' + esc(taal) + '. Zet <b>taal: ' + esc(taal) + '</b> in de &lt;meta&gt; van een song en draai start_songboek.bat.</p>'
+      : huis && !songs.length
+        ? '<p class="info">Nog geen huiswerk-songs. Zet <b>huiswerk: ja</b> in de &lt;meta&gt; van een song en draai start_songboek.bat.</p>'
       : rep && !songs.length
         ? '<p class="info">Nog geen songs in het repertoire. Zet <b>repertoire: ja</b> in de &lt;meta&gt; van een song en draai start_songboek.bat.</p>'
         : '<p class="info">Geen songs gevonden.</p>');
@@ -495,6 +501,7 @@ function route() {
   if (huidigGeluid) { huidigGeluid.pause(); huidigGeluid = null; }
   if (location.hash === '#repertoire') toonOverzicht('rep');
   else if (location.hash === '#nieuw') toonOverzicht('nieuw');
+  else if (location.hash === '#huiswerk') toonOverzicht('huiswerk');
   else if (location.hash === '#tokkelsongs') toonTokkelsongs();
   else if (location.hash === '#tokkels' || location.hash.startsWith('#tokkels/')) toonTokkels(decodeURIComponent(location.hash.slice(9)).toUpperCase());
   else if (location.hash.startsWith('#taal/')) toonOverzicht('taal-' + decodeURIComponent(location.hash.slice(6)).toUpperCase());

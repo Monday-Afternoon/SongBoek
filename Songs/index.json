@@ -7,6 +7,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -17,6 +18,7 @@
   "repertoire": false,
   "taal": "D",
   "toegevoegd": "2026-11-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -27,6 +29,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -37,6 +40,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -47,6 +51,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -57,6 +62,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -67,6 +73,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -77,6 +84,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -87,6 +95,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -97,6 +106,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -107,6 +117,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -117,6 +128,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -127,6 +139,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -137,6 +150,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-12-03",
+  "huiswerk": true,
   "goed": false
  },
  {
@@ -147,6 +161,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -157,6 +172,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -167,6 +183,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -177,6 +194,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -187,6 +205,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -197,6 +216,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -207,6 +227,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -217,6 +238,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -227,6 +249,7 @@
   "repertoire": false,
   "taal": "SP",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -237,6 +260,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -247,6 +271,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -257,6 +282,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-16",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -267,6 +293,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -277,6 +304,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -287,6 +315,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -297,6 +326,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-20",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -307,6 +337,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-20",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -317,6 +348,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -327,6 +359,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -337,6 +370,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -347,6 +381,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -357,6 +392,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -367,6 +403,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -377,6 +414,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -387,6 +425,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -397,6 +436,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -407,6 +447,7 @@
   "repertoire": false,
   "taal": "SP",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -417,6 +458,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -427,6 +469,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-11-09",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -437,6 +480,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -447,6 +491,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-04",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -457,6 +502,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -467,6 +513,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -477,6 +524,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -487,6 +535,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -497,6 +546,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -507,6 +557,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -517,6 +568,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-14",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -527,6 +579,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -537,6 +590,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-20",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -547,6 +601,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-06",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -557,6 +612,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -567,6 +623,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -577,6 +634,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -587,6 +645,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -597,6 +656,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-13",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -607,6 +667,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -617,6 +678,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -627,6 +689,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -637,6 +700,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -647,6 +711,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -657,6 +722,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-30",
+  "huiswerk": true,
   "goed": false
  },
  {
@@ -667,6 +733,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -677,6 +744,7 @@
   "repertoire": false,
   "taal": "D",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -687,6 +755,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-31",
+  "huiswerk": true,
   "goed": false
  },
  {
@@ -697,6 +766,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -707,6 +777,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-16",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -717,6 +788,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -727,6 +799,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-15",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -737,6 +810,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -747,6 +821,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -757,6 +832,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-09",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -767,6 +843,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -777,6 +854,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -787,6 +865,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -797,6 +876,7 @@
   "repertoire": true,
   "taal": "SP",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -807,6 +887,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -817,6 +898,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -827,6 +909,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-05",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -837,6 +920,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -847,6 +931,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -857,6 +942,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -867,6 +953,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -877,6 +964,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -887,6 +975,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -897,6 +986,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -907,6 +997,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-16",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -917,6 +1008,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -927,6 +1019,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -937,6 +1030,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -947,6 +1041,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-14",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -957,6 +1052,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -967,6 +1063,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -977,6 +1074,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -987,6 +1085,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -997,6 +1096,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1007,6 +1107,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1017,6 +1118,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1027,6 +1129,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1037,6 +1140,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1047,6 +1151,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1057,6 +1162,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1067,6 +1173,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1077,6 +1184,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1087,6 +1195,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1097,6 +1206,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1107,6 +1217,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1117,6 +1228,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-09",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1127,6 +1239,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1137,6 +1250,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-11-23",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1147,6 +1261,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1157,6 +1272,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1167,6 +1283,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1177,6 +1294,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1187,6 +1305,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1197,6 +1316,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1207,6 +1327,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1217,6 +1338,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-30",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1227,6 +1349,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1237,6 +1360,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1247,6 +1371,7 @@
   "repertoire": true,
   "taal": "SP",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1257,6 +1382,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1267,6 +1393,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1277,6 +1404,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1287,6 +1415,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1297,6 +1426,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1307,6 +1437,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1317,6 +1448,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1327,6 +1459,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1337,6 +1470,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1347,6 +1481,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-22",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1357,6 +1492,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-02",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1367,6 +1503,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1377,6 +1514,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1387,6 +1525,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1397,6 +1536,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1407,6 +1547,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1417,6 +1558,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1427,6 +1569,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1437,6 +1580,7 @@
   "repertoire": true,
   "taal": "NL",
   "toegevoegd": "2026-11-23",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1447,6 +1591,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1457,6 +1602,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1467,6 +1613,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1477,6 +1624,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-10",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1487,6 +1635,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-29",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1497,6 +1646,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1507,6 +1657,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1517,6 +1668,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -1527,6 +1679,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1537,6 +1690,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1547,6 +1701,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-02",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1557,6 +1712,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1567,6 +1723,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1577,6 +1734,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1587,6 +1745,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1597,6 +1756,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1607,6 +1767,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-28",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1617,6 +1778,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-21",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1627,6 +1789,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1637,6 +1800,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1647,6 +1811,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1657,6 +1822,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1667,6 +1833,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1677,6 +1844,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-21",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1687,6 +1855,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1697,6 +1866,7 @@
   "repertoire": true,
   "taal": "SP",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1707,6 +1877,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1717,6 +1888,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1727,6 +1899,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-15",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1737,6 +1910,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1747,6 +1921,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-06",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1757,6 +1932,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1767,6 +1943,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-03",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1777,6 +1954,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-02",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1787,6 +1965,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1797,6 +1976,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1807,6 +1987,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1817,6 +1998,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1827,6 +2009,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1837,6 +2020,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1847,6 +2031,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-17",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1857,6 +2042,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1867,6 +2053,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1877,6 +2064,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1887,6 +2075,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-21",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1897,6 +2086,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1907,6 +2097,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1917,6 +2108,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1927,6 +2119,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1937,6 +2130,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1947,6 +2141,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1957,6 +2152,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-11",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1967,6 +2163,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1977,6 +2174,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1987,6 +2185,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -1997,6 +2196,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2007,6 +2207,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-16",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2017,6 +2218,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-26",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2027,6 +2229,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-26",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2037,6 +2240,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-05",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2047,6 +2251,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-21",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2057,6 +2262,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2067,6 +2273,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2077,6 +2284,7 @@
   "repertoire": false,
   "taal": "SP",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2087,6 +2295,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2097,6 +2306,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2107,6 +2317,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-11",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2117,6 +2328,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2127,6 +2339,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2137,6 +2350,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-27",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -2147,6 +2361,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-11-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2157,6 +2372,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2167,6 +2383,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2177,6 +2394,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-07",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2187,6 +2405,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2197,6 +2416,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2207,6 +2427,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-06",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2217,6 +2438,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2227,6 +2449,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2237,6 +2460,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-12-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2247,6 +2471,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2257,6 +2482,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2267,6 +2493,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2277,6 +2504,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2287,6 +2515,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -2297,6 +2526,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2307,6 +2537,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2317,6 +2548,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2327,6 +2559,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2337,6 +2570,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2347,6 +2581,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2357,6 +2592,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-13",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2367,6 +2603,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2377,6 +2614,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2387,6 +2625,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2397,6 +2636,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2407,6 +2647,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2417,6 +2658,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2427,6 +2669,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-11-15",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2437,6 +2680,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-15",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2447,6 +2691,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-08",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2457,6 +2702,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-02",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2467,6 +2713,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2477,6 +2724,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-23",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2487,6 +2735,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-19",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2497,6 +2746,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2507,6 +2757,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2517,6 +2768,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2527,6 +2779,7 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-12",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2537,6 +2790,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2547,6 +2801,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-20",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2557,6 +2812,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2567,6 +2823,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-20",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2577,6 +2834,7 @@
   "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2587,6 +2845,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2597,6 +2856,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-11-14",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2607,6 +2867,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2617,6 +2878,7 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2627,6 +2889,7 @@
   "repertoire": true,
   "taal": "NL",
   "toegevoegd": "2026-11-30",
+  "huiswerk": false,
   "goed": true
  },
  {
@@ -2637,6 +2900,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-18",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2647,6 +2911,7 @@
   "repertoire": false,
   "taal": "IERS",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2657,6 +2922,7 @@
   "repertoire": false,
   "taal": "NL",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  },
  {
@@ -2667,6 +2933,7 @@
   "repertoire": false,
   "taal": "FR",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
   "goed": false
  }
 ]
