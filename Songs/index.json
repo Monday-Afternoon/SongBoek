@@ -470,7 +470,7 @@
   "taal": "IERS",
   "toegevoegd": "2026-11-09",
   "huiswerk": false,
-  "goed": false
+  "goed": true
  },
  {
   "bestand": "Carrickfergus.html",
@@ -1859,6 +1859,17 @@
   "goed": false
  },
  {
+  "bestand": "Pistols And Rifles.html",
+  "titel": "Pistols And Rifles",
+  "artiest": "Fred Eaglesmith (2004)",
+  "key": "Em",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-14",
+  "huiswerk": false,
+  "goed": false
+ },
+ {
   "bestand": "Prenda Del Alma.html",
   "titel": "Prenda Del Alma",
   "artiest": "Los Lobos (1987)",
@@ -1976,6 +1987,17 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-01",
+  "huiswerk": false,
+  "goed": false
+ },
+ {
+  "bestand": "Scarborough Fair.html",
+  "titel": "Scarborough Fair",
+  "artiest": "Paul Simon & Art Garfunkel (1966)",
+  "key": "Em",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-14",
   "huiswerk": false,
   "goed": false
  },
