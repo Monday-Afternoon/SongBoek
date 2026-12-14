@@ -711,15 +711,15 @@
   "repertoire": true,
   "taal": "IERS",
   "toegevoegd": "2026-10-18",
-  "huiswerk": false,
-  "goed": false
+  "huiswerk": true,
+  "goed": true
  },
  {
   "bestand": "Down The Line.html",
   "titel": "Down The Line",
   "artiest": "Fred Eaglesmith",
   "key": "A",
-  "repertoire": false,
+  "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-11-30",
   "huiswerk": true,
@@ -752,7 +752,7 @@
   "titel": "Every River",
   "artiest": "Runrig",
   "key": "G",
-  "repertoire": false,
+  "repertoire": true,
   "taal": "",
   "toegevoegd": "2026-10-31",
   "huiswerk": true,
@@ -2300,7 +2300,7 @@
  },
  {
   "bestand": "The Boxer.html",
-  "titel": "THE BOXER",
+  "titel": "The Boxer",
   "artiest": "Simon & Garfunkel (1969)",
   "key": "G",
   "repertoire": false,
