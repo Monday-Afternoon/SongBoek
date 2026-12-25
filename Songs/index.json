@@ -803,6 +803,17 @@
   "goed": false
  },
  {
+  "bestand": "Everybody Needs Somebody to Love.html",
+  "titel": "Everybody Needs Somebody to Love",
+  "artiest": "Blues Brothers",
+  "key": "F",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-25",
+  "huiswerk": false,
+  "goed": false
+ },
+ {
   "bestand": "Fast Car.html",
   "titel": "Fast Car",
   "artiest": "Tracy Chapman (1988)",
@@ -1844,6 +1855,28 @@
   "repertoire": false,
   "taal": "",
   "toegevoegd": "2026-10-21",
+  "huiswerk": false,
+  "goed": false
+ },
+ {
+  "bestand": "On The Road Again (Canned Heat).html",
+  "titel": "On The Road Again (Canned Heat)",
+  "artiest": "Canned Heat (1967)",
+  "key": "E",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-25",
+  "huiswerk": false,
+  "goed": false
+ },
+ {
+  "bestand": "On The Road Again.html",
+  "titel": "On The Road Again",
+  "artiest": "Canned Heat (1967)",
+  "key": "E",
+  "repertoire": false,
+  "taal": "",
+  "toegevoegd": "2026-12-25",
   "huiswerk": false,
   "goed": false
  },
